@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://misuctiafrovjtnznaej.supabase.co; connect-src https://misuctiafrovjtnznaej.supabase.co; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>GUDEX — O console dos streamers</title>
+  <meta name="description" content="GUDEX: launcher para PC com jogos e ferramentas que deixam a sua live do TikTok mais divertida.">
+  <link rel="icon" href="cube.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- MENU -->
+  <header class="nav">
+    <a href="#inicio" class="brand"><img src="cube.svg" alt="" width="22" height="22"> GUDEX</a>
+    <nav class="nav-links">
+      <a href="#jogos">Jogos</a>
+      <a href="#como-funciona">Como comprar</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="https://discord.gg/qebdHeUEPe" class="nav-cta" target="_blank" rel="noopener noreferrer">Entrar no Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TOPO -->
+    <section class="hero container" id="inicio">
+      <img src="cube.svg" alt="Logo GUDEX" class="cube" width="150" height="150">
+      <h1>GUDEX</h1>
+      <div class="tagline">O console dos streamers</div>
+      <p class="desc">Jogos para a sua live do TikTok em que o chat participa. Entre no nosso Discord para comprar, tirar dúvidas e saber dos lançamentos.</p>
+      <div class="hero-buttons">
+        <a href="#jogos" class="btn">Ver jogos</a>
+        <a href="https://discord.gg/qebdHeUEPe" class="btn btn-ghost" target="_blank" rel="noopener noreferrer" data-discord>Entrar no Discord</a>
+      </div>
+    </section>
+
+    <!-- VANTAGENS -->
+    <section class="container">
+      <div class="grid-3">
+        <div class="card feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <h3>Tudo num lugar só</h3>
+          <p>Um launcher para PC com todos os jogos de live juntos. Abriu, escolheu, jogou.</p>
+        </div>
+        <div class="card feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2.5"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2"/></svg>
+          <h3>Feito para live</h3>
+          <p>Seu chat participa dos jogos e a live fica mais animada, com mais gente interagindo.</p>
+        </div>
+        <div class="card feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/></svg>
+          <h3>Login fácil e seguro</h3>
+          <p>Entre com Google, Discord, TikTok ou e-mail. Sem senha nova pra decorar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOGOS (carregados automaticamente das releases) -->
+    <section class="container" id="jogos">
+      <div class="section-title">
+        <h2>Jogos</h2>
+        <p>Todo jogo novo que sai aparece aqui automaticamente.</p>
+      </div>
+      <div class="games-grid" id="lista-jogos"></div>
+      <p class="games-status" id="status-jogos">Carregando jogos…</p>
+      <p class="secure-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        Todas as compras são feitas pelo nosso Discord oficial.
+      </p>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="container" id="como-funciona">
+      <div class="section-title">
+        <h2>Como comprar</h2>
+        <p>Em 3 passos você já está jogando na live.</p>
+      </div>
+      <div class="grid-3 steps">
+        <div class="card step">
+          <h3>Entre no Discord</h3>
+          <p>Clique em "Entrar no Discord" e entre no servidor do GUDEX.</p>
+        </div>
+        <div class="card step">
+          <h3>Escolha e compre</h3>
+          <p>Escolha o jogo e faça a compra direto pelo Discord.</p>
+        </div>
+        <div class="card step">
+          <h3>Comece a live</h3>
+          <p>Com o acesso liberado, abra o jogo no GUDEX e divirta o seu chat.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DÚVIDAS -->
+    <section class="container" id="duvidas">
+      <div class="section-title">
+        <h2>Dúvidas</h2>
+      </div>
+      <div class="faq">
+        <details class="card">
+          <summary>Preciso de um PC bom?</summary>
+          <p>Não. O GUDEX é leve e roda na maioria dos PCs que já conseguem fazer live.</p>
+        </details>
+        <details class="card">
+          <summary>Como eu compro um jogo?</summary>
+          <p>Entre no nosso Discord e siga as instruções de compra por lá. Depois do pagamento, o jogo é liberado na sua conta GUDEX.</p>
+        </details>
+        <details class="card">
+          <summary>Tenho dúvida ou problema, onde falo com vocês?</summary>
+          <p>No nosso Discord. É lá que a gente avisa sobre jogos novos e ajuda com qualquer problema.</p>
+        </details>
+        <details class="card">
+          <summary>Funciona com o TikTok Live?</summary>
+          <p>Sim! O GUDEX foi feito pensando em lives do TikTok, com jogos em que o seu chat participa.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CHAMADA FINAL -->
+    <section class="container">
+      <div class="card cta-final">
+        <h2>Pronto para deixar sua live mais divertida?</h2>
+        <p>Entre no Discord e escolha seu primeiro jogo.</p>
+        <div class="hero-buttons">
+          <a href="https://discord.gg/qebdHeUEPe" class="btn" target="_blank" rel="noopener noreferrer">Entrar no Discord</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 GUDEX. Todos os direitos reservados.</span>
+      <nav>
+        <a href="termos.html">Termos de Uso</a>
+        <a href="privacidade.html">Privacidade</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
